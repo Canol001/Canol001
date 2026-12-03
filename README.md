@@ -4,10 +4,7 @@
 
 </div>
 
-<!-- <img width="952" height="392" alt="image" src="https://github.com/user-attachments/assets/17643eb7-0e0f-41c8-8340-fd340cc5d43a" /> -->
-<img width="952" height="392" alt="image" src="https://github.com/user-attachments/assets/c11c09f8-61ac-4187-881c-d83412be9df8" />
-
-
+<img width="922" height="402" alt="image" src="https://github.com/user-attachments/assets/f72e9ec5-2f39-4061-9901-4f00378b5d78" />
 
 <p align="center">
   💻 Full-Stack Developer<br>
